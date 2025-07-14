@@ -128,7 +128,7 @@
                             </mask>
                             <g mask="url(#mask0)">
                                 <!-- ✅ Added fill color here -->
-                                 <!-- #5a43cb -->
+                                <!-- #5a43cb -->
                                 <path fill="#000435" d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 
                 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
                 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 
@@ -139,6 +139,39 @@
                             </g>
                         </svg>
                     </div>
+                    <style>
+                        /* Default blob color (light mode) */
+                        .home__blob path {
+                            fill: #000435;
+                            transition: fill 0.3s ease;
+                        }
+
+                        /* Dark mode blob color */
+                        .dark-theme .home__blob path,
+                        [data-theme="dark"] .home__blob path,
+                        body.dark .home__blob path {
+                            fill: #5a43cb;
+                        }
+
+                        /* Alternative approach if you're using a different dark mode class */
+                        .dark-mode .home__blob path {
+                            fill: #5a43cb;
+                        }
+
+                        /* If you're using CSS variables for theme switching */
+                        :root {
+                            --blob-color: #000435;
+                        }
+
+                        [data-theme="dark"] {
+                            --blob-color: #5a43cb;
+                        }
+
+                        .home__blob path {
+                            fill: var(--blob-color);
+                            transition: fill 0.3s ease;
+                        }
+                    </style>
 
 
                     <div class="home__data">
@@ -923,13 +956,18 @@
                     <div class="portfolio__data">
                         <h3 class="portfolio__title">BH Digital Solutions</h3>
                         <p class="portfolio__description">
-                            <b>Digital Agency Platform</b><br>A professional business website for digital marketing agency built with HTML, CSS, and JavaScript, featuring integrated chatbot for client support. Showcases comprehensive services including social media management, SEO, web development, and graphic design. Includes portfolio management system, responsive design, and secure client inquiry forms for enhanced user engagement and lead generation.<br>
+                            <b>Digital Agency Platform</b><br>A professional business website for digital marketing
+                            agency built with HTML, CSS, and JavaScript, featuring integrated chatbot for client
+                            support. Showcases comprehensive services including social media management, SEO, web
+                            development, and graphic design. Includes portfolio management system, responsive design,
+                            and secure client inquiry forms for enhanced user engagement and lead generation.<br>
                         </p>
                         <a href="https://bhdigitalsolutions.netlify.app/" target="_blank" class="portfolio__button">
                             Demo
                             <!-- <i class="fas fa-arrow-right button__icon"></i> -->
                         </a>
-                        <a href="https://github.com/HarshitBhalani/BH_Digital_Solutions.github.io" target="_blank" class="portfolio__button">
+                        <a href="https://github.com/HarshitBhalani/BH_Digital_Solutions.github.io" target="_blank"
+                            class="portfolio__button">
                             GitHub
                             <!-- <i class="fab fa-github button__icon"></i> -->
                         </a>
@@ -943,13 +981,17 @@
                     <div class="portfolio__data">
                         <h3 class="portfolio__title">Hidden Vibes Website</h3>
                         <p class="portfolio__description">
-                            <b>Business Website (Freelance)</b><br>A responsive business website developed as a freelance project for Hidden Vibes bike shield canopy brand, built with HTML, CSS, and JavaScript. Features WhatsApp chat integration for instant customer support, functional contact forms for lead generation, and cross-device compatibility.<br><br><br>
+                            <b>Business Website (Freelance)</b><br>A responsive business website developed as a
+                            freelance project for Hidden Vibes bike shield canopy brand, built with HTML, CSS, and
+                            JavaScript. Features WhatsApp chat integration for instant customer support, functional
+                            contact forms for lead generation, and cross-device compatibility.<br><br><br>
                         </p>
                         <a href="https://hidden-vibes-x-sepal.vercel.app" target="_blank" class="portfolio__button">
                             Demo
                             <!-- <i class="fas fa-arrow-right button__icon"></i> -->
                         </a>
-                        <a href="https://github.com/HarshitBhalani/HiddenVibes-X-sepal" target="_blank" class="portfolio__button">
+                        <a href="https://github.com/HarshitBhalani/HiddenVibes-X-sepal" target="_blank"
+                            class="portfolio__button">
                             GitHub
                             <!-- <i class="fab fa-github button__icon"></i> -->
                         </a>
@@ -1137,7 +1179,7 @@
             <div class="footer__container container grid">
                 <div>
                     <h1 class="footer__title">Harshit</h1>
-                    <span class="footer__subtitle">Frontend developer</span>
+                    <span class="footer__subtitle">MERN Stack Developer</span>
                 </div>
 
                 <ul class="footer__links">
@@ -1162,8 +1204,7 @@
                     <a href="https://www.instagram.com/justcoding5/" target="_blank" class="footer__social">
                         <i class="uil uil-instagram"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/harshit-bhalani" target="_blank"
-                        class="footer__social">
+                    <a href="https://www.linkedin.com/in/harshit-bhalani" target="_blank" class="footer__social">
                         <i class="uil uil-linkedin-alt"></i>
                     </a>
                     <!-- <a href="https://www.twitter.com/" target="_blank" class="footer__social">
@@ -1185,7 +1226,8 @@
 
     <!--==================== FOOTER 1====================-->
     <footer class="footer">
-        <p class="footer__copy">Copyright © 2025, All Right Reserved <br>Created By <strong> Harshit Bhalani </strong></p>
+        <p class="footer__copy">Copyright © 2025, All Right Reserved <br>Created By <strong> Harshit Bhalani </strong>
+        </p>
     </footer>
     <!--==================== FOOTER 1 ====================-->
 
