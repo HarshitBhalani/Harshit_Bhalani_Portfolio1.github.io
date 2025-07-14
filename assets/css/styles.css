@@ -801,7 +801,7 @@ img {
 
 :root {
   /* --container-color: #fff; */
-  /* --title-color: #333; */
+  --title-color: #333;
   /* --text-color: #666; */
   /* --first-color: #007bff; */
   /* --h3-font-size: 1.2rem; */
@@ -826,7 +826,7 @@ img {
   font-size: 2.5rem;
   text-align: center;
   margin-bottom: 0.5rem;
-  color: #333;
+  color: hsl(250, 57%, 53%);
 }
 
 .section__subtitle {
