@@ -1036,6 +1036,7 @@ code.container {
   line-height: 1.7;
   width: 100%;
   flex: 1 1 auto;
+  min-height: 150px;
 }
 
 .portfolio__button {
@@ -1097,6 +1098,10 @@ code.container {
 
   .portfolio__img {
     max-height: 300px;
+  }
+
+  .portfolio__description {
+    min-height: auto;
   }
 }
 
@@ -1240,11 +1245,12 @@ code.container {
 
 .footer__container {
   row-gap: 3.5rem;
+  align-items: center;
 }
 
 .footer__bg {
   background-color: var(--first-color-second);
-  padding: 2rem 0rem 3rem;
+  padding: 2.5rem 0 2rem;
 }
 
 .footer__title {
@@ -1254,32 +1260,54 @@ code.container {
 
 .footer__subtitle {
   font-size: var(--small-font-size);
+  line-height: 1.7;
+  max-width: 280px;
 }
 
 .footer__links {
   display: flex;
   flex-direction: column;
-  row-gap: 1.5rem;
+  row-gap: 1rem;
+  padding-left: 0;
 }
 
 .footer__link:hover {
   color: var(--first-color-lighter);
 }
 
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
 .footer__social {
   font-size: 1.25rem;
-  margin-right: var(--mb-1-5);
+  margin-right: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  transition: 0.3s;
 }
 
 .footer__social:hover {
   color: var(--first-color-lighter);
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 .footer__copy {
   font-size: var(--smaller-font-size);
   text-align: center;
   color: white;
-  margin-top: var(--mb-3);
+  margin-top: var(--mb-2);
+  line-height: 1.8;
+  opacity: 0.9;
+  grid-column: 1 / -1;
 }
 
 .footer__title,
