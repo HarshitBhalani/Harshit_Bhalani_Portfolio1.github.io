@@ -159,6 +159,30 @@ img {
   text-align: center;
 }
 
+.section__code {
+  width: fit-content;
+  max-width: min(90%, 620px);
+  margin: -1.5rem auto var(--mb-2);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(110, 87, 224, 0.14);
+  color: #5543ad;
+  font-family: "Courier New", monospace;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(110, 87, 224, 0.08);
+  white-space: normal;
+  word-break: break-word;
+}
+
+body.dark-theme .section__code {
+  background: rgba(29, 32, 56, 0.86);
+  color: #c8bdff;
+  border-color: rgba(188, 174, 255, 0.18);
+}
+
 /*==================== LAYOUT ====================*/
 
 .container {
@@ -281,12 +305,170 @@ img {
 
 .home__container {
   gap: 1rem;
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
 }
 
 .home__content {
   grid-template-columns: 0.5fr 3fr;
   padding-top: 3.5rem;
   align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.home__code-leak {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.home__code-card {
+  position: absolute;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(110, 87, 224, 0.16);
+  color: #433783;
+  font-family: "Courier New", monospace;
+  font-size: 0.68rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  box-shadow: 0 14px 30px rgba(110, 87, 224, 0.08);
+  backdrop-filter: blur(6px);
+  opacity: 0.96;
+  max-width: calc(100% - 2rem);
+}
+
+.home__code-card--left {
+  top: 2.5rem;
+  right: 2rem;
+  width: 220px;
+  transform: rotate(5deg);
+}
+
+.home__code-card--right {
+  bottom: 3.5rem;
+  left: 1rem;
+  width: 240px;
+  transform: rotate(-5deg);
+}
+
+.home__code-tag {
+  position: absolute;
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #5543ad;
+  font-family: "Courier New", monospace;
+  font-size: 0.68rem;
+  border: 1px solid rgba(110, 87, 224, 0.14);
+  box-shadow: 0 10px 24px rgba(110, 87, 224, 0.08);
+  max-width: calc(100% - 1.5rem);
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.home__code-tag--one {
+  top: 1.2rem;
+  left: 4.5rem;
+}
+
+.home__code-tag--two {
+  right: 1.5rem;
+  bottom: 1rem;
+  width: fit-content;
+}
+
+body.dark-theme .home__code-card {
+  background: rgba(8, 11, 29, 0.92);
+  color: #d7d3ff;
+}
+
+body.dark-theme .home__code-tag {
+  background: rgba(29, 32, 56, 0.86);
+  color: #bcaeff;
+  border-color: rgba(188, 174, 255, 0.2);
+}
+
+@media screen and (max-width: 768px) {
+  .section__code {
+    max-width: min(92%, 460px);
+    margin: -1.25rem auto 1.5rem;
+    font-size: 0.68rem;
+    padding: 0.5rem 0.85rem;
+  }
+
+  .home__container {
+    border-radius: 1rem;
+  }
+
+  .home__code-card {
+    font-size: 0.61rem;
+    line-height: 1.5;
+    padding: 0.7rem 0.8rem;
+  }
+
+  .home__code-card--left {
+    top: 1rem;
+    right: 0.75rem;
+    width: 175px;
+    transform: rotate(4deg);
+  }
+
+  .home__code-card--right {
+    bottom: 1.5rem;
+    left: 0.5rem;
+    width: 185px;
+    transform: rotate(-4deg);
+  }
+
+  .home__code-tag {
+    font-size: 0.58rem;
+    padding: 0.38rem 0.7rem;
+  }
+
+  .home__code-tag--one {
+    top: 0.7rem;
+    left: 3.5rem;
+  }
+
+  .home__code-tag--two {
+    right: 0.75rem;
+    bottom: 0.35rem;
+  }
+}
+
+@media screen and (max-width: 568px) {
+  .section__code {
+    max-width: 94%;
+    margin: -1rem auto 1.25rem;
+    font-size: 0.64rem;
+  }
+
+  .home__code-card--right {
+    display: none;
+  }
+
+  .home__code-card--left {
+    top: 1rem;
+    right: 0.35rem;
+    width: 150px;
+  }
+
+  .home__code-tag--two {
+    display: none;
+  }
+
+  .home__code-tag--one {
+    left: 3rem;
+    top: 0.5rem;
+    max-width: 180px;
+  }
 }
 
 .home__social {
@@ -1264,6 +1446,18 @@ code.container {
   max-width: 280px;
 }
 
+.footer__code {
+  width: fit-content;
+  margin-top: 0.85rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.86);
+  font-family: "Courier New", monospace;
+  font-size: 0.72rem;
+}
+
 .footer__links {
   display: flex;
   flex-direction: column;
@@ -1389,6 +1583,20 @@ code.container {
     width: 180px;
   }
 
+  .home__code-card {
+    display: none;
+  }
+
+  .home__code-tag--one {
+    left: 3.25rem;
+    top: 0.75rem;
+  }
+
+  .home__code-tag--two {
+    right: 0.75rem;
+    bottom: 0.25rem;
+  }
+
   .skills__title {
     font-size: var(--normal-font-size);
   }
@@ -1404,6 +1612,12 @@ code.container {
 
   .services__content {
     padding-right: 3.5rem;
+  }
+
+  .section__code {
+    margin-top: -1rem;
+    font-size: 0.66rem;
+    padding: 0.5rem 0.75rem;
   }
 
   .services__modal {
