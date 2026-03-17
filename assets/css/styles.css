@@ -1056,8 +1056,16 @@ code.container {
   min-height: 44px;
 }
 
-.portfolio__button--wide {
-  flex-basis: 100%;
+.portfolio__footer {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding-top: 0.5rem;
+}
+
+.portfolio__footer-button {
+  flex: 0 1 auto;
+  min-width: 240px;
 }
 
 .portfolio__button:hover {
