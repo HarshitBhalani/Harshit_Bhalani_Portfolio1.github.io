@@ -2245,3 +2245,20 @@ body.dark-theme .landing__footer {
     transition: none;
   }
 }
+
+/*==================== PORTFOLIO FEATURED CARD ====================*/
+.portfolio__feature {
+  grid-column: 1 / -1;
+}
+
+.portfolio__feature .landing__img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.portfolio__feature-stack {
+  font-size: var(--smaller-font-size);
+  color: var(--text-color-light);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
